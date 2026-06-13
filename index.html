@@ -9,7 +9,7 @@
       content="Mark Otto, Jacob Thornton, and Bootstrap contributors"
     />
     <meta name="generator" content="Astro v5.13.2" />
-    <title>Carousel Template · Bootstrap v5.3</title>
+    <title>Academia Bombados</title>
     <link
       rel="canonical"
       href="https://getbootstrap.com/docs/5.3/examples/carousel/"
@@ -17,8 +17,8 @@
     <script src="../assets/js/color-modes.js"></script>
     <link href="../assets/dist/css/bootstrap.min.css" rel="stylesheet" />
     <meta name="theme-color" content="#712cf9" />
-    <link href="./assets/style/carousel.css" rel="stylesheet"
-    <link href="./assets/style/style.css" rel="stylesheet" />
+    <link href="../assets/style/carousel.css" rel="stylesheet" />
+    <link href="../assets/style/style.css" rel="stylesheet" />
     
 
   </head>
@@ -62,7 +62,7 @@
         <svg class="bi my-1 theme-icon-active" aria-hidden="true">
           <use href="#circle-half"></use>
         </svg>
-        <span class="visually-hidden" id="bd-theme-text">Toggle theme</span>
+        <span class="visually-hidden" id="bd-theme-text">mudar tema</span>
       </button>
       <ul
         class="dropdown-menu dropdown-menu-end shadow"
@@ -118,10 +118,13 @@
         </li>
       </ul>
     </div>
+    
+    <!--Menu de Navegação-->
+    
     <header data-bs-theme="dark">
       <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
         <div class="container-fluid">
-          <a class="navbar-brand" href="#">Carousel</a>
+          <a class="navbar-brand" href="index.html">Academia Bombados</a>
           <button
             class="navbar-toggler"
             type="button"
@@ -136,7 +139,7 @@
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav me-auto mb-2 mb-md-0">
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
               </li>
               <li class="nav-item"><a class="nav-link" href="#">Link</a></li>
               <li class="nav-item">
@@ -158,6 +161,11 @@
         </div>
       </nav>
     </header>
+
+<!--Fim do Menu de Navegação-->
+
+
+
     <main>
       <div id="myCarousel" class="carousel slide mb-6" data-bs-ride="carousel">
         <div class="carousel-indicators">
@@ -182,6 +190,9 @@
             aria-label="Slide 3"
           ></button>
         </div>
+
+<!--Banner aluno-->
+
         <div class="carousel-inner">
           <div class="carousel-item active">
             <svg
@@ -198,19 +209,24 @@
                 fill="var(--bs-secondary-color)"
               ></rect>
             </svg>
+
             <div class="container">
               <div class="carousel-caption text-start">
-                <h1>Example headline.</h1>
+                <h1>Seja um membro da Academia Bombados</h1>
                 <p class="opacity-75">
-                  Some representative placeholder content for the first slide of
-                  the carousel.
+                 Cadastre-se para ter acesso a uma academia completa com os melhores equipamentos e profissionais.
                 </p>
                 <p>
-                  <a class="btn btn-lg btn-primary" href="#">Sign up today</a>
+                  <a class="btn btn-lg btn-primary" href="cadastrar_aluno.html">Cadastre-se</a>
                 </p>
               </div>
             </div>
           </div>
+
+          <!--Fim do Banner aluno-->
+
+          <!--Banner instrutor-->
+
           <div class="carousel-item">
             <svg
               aria-hidden="true"
@@ -228,43 +244,17 @@
             </svg>
             <div class="container">
               <div class="carousel-caption">
-                <h1>Another example headline.</h1>
+                <h1>Seja um instrutor da Academia Bombados</h1>
                 <p>
-                  Some representative placeholder content for the second slide
-                  of the carousel.
+                  Cadastre-se para participar de uma equipe de profissionais qualificados.
                 </p>
-                <p><a class="btn btn-lg btn-primary" href="#">Learn more</a></p>
+                <p><a class="btn btn-lg btn-primary" href="cadastrar_instrutor.html">Cadastre-se</a></p>
               </div>
             </div>
           </div>
-          <div class="carousel-item">
-            <svg
-              aria-hidden="true"
-              class="bd-placeholder-img"
-              height="100%"
-              preserveAspectRatio="xMidYMid slice"
-              width="100%"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <rect
-                width="100%"
-                height="100%"
-                fill="var(--bs-secondary-color)"
-              ></rect>
-            </svg>
-            <div class="container">
-              <div class="carousel-caption text-end">
-                <h1>One more for good measure.</h1>
-                <p>
-                  Some representative placeholder content for the third slide of
-                  this carousel.
-                </p>
-                <p>
-                  <a class="btn btn-lg btn-primary" href="#">Browse gallery</a>
-                </p>
-              </div>
-            </div>
-          </div>
+
+          <!--Fim do Banner instrutor-->
+
         </div>
         <button
           class="carousel-control-prev"
@@ -287,104 +277,27 @@
       </div>
       <!-- Marketing messaging and featurettes
   ================================================== -->
-      <!-- Wrap the rest of the page in another container to center all the content. -->
+      
+  <!-- Inicio dos Cards Informativos -->
+
       <div class="container marketing">
         <!-- Three columns of text below the carousel -->
         <div class="row">
-          <div class="col-lg-4">
-            <svg
-              aria-label="Placeholder"
-              class="bd-placeholder-img rounded-circle"
-              height="140"
-              preserveAspectRatio="xMidYMid slice"
-              role="img"
-              width="140"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <title>Placeholder</title>
-              <rect
-                width="100%"
-                height="100%"
-                fill="var(--bs-secondary-color)"
-              ></rect>
-            </svg>
-            <h2 class="fw-normal">Heading</h2>
-            <p>
-              Some representative placeholder content for the three columns of
-              text below the carousel. This is the first column.
-            </p>
-            <p>
-              <a class="btn btn-secondary" href="#">View details &raquo;</a>
-            </p>
-          </div>
-          <!-- /.col-lg-4 -->
-          <div class="col-lg-4">
-            <svg
-              aria-label="Placeholder"
-              class="bd-placeholder-img rounded-circle"
-              height="140"
-              preserveAspectRatio="xMidYMid slice"
-              role="img"
-              width="140"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <title>Placeholder</title>
-              <rect
-                width="100%"
-                height="100%"
-                fill="var(--bs-secondary-color)"
-              ></rect>
-            </svg>
-            <h2 class="fw-normal">Heading</h2>
-            <p>
-              Another exciting bit of representative placeholder content. This
-              time, we've moved on to the second column.
-            </p>
-            <p>
-              <a class="btn btn-secondary" href="#">View details &raquo;</a>
-            </p>
-          </div>
-          <!-- /.col-lg-4 -->
-          <div class="col-lg-4">
-            <svg
-              aria-label="Placeholder"
-              class="bd-placeholder-img rounded-circle"
-              height="140"
-              preserveAspectRatio="xMidYMid slice"
-              role="img"
-              width="140"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <title>Placeholder</title>
-              <rect
-                width="100%"
-                height="100%"
-                fill="var(--bs-secondary-color)"
-              ></rect>
-            </svg>
-            <h2 class="fw-normal">Heading</h2>
-            <p>
-              And lastly this, the third column of representative placeholder
-              content.
-            </p>
-            <p>
-              <a class="btn btn-secondary" href="#">View details &raquo;</a>
-            </p>
-          </div>
-          <!-- /.col-lg-4 -->
-        </div>
+          
         <!-- /.row -->
+        
+        
         <!-- START THE FEATURETTES -->
+         
         <hr class="featurette-divider" />
         <div class="row featurette">
           <div class="col-md-7">
             <h2 class="featurette-heading fw-normal lh-1">
-              First featurette heading.
-              <span class="text-body-secondary">It’ll blow your mind.</span>
+              Na academia Bombados
+              <span class="text-body-secondary">você encontra os melhores equipamentos para alcançar seus objetivos.</span>
             </h2>
             <p class="lead">
-              Some great placeholder content for the first featurette here.
-              Imagine some exciting prose here.
+              Aqui na academia Bombados, temos uma variedade de equipamentos de última geração para atender às suas necessidades.
             </p>
           </div>
           <div class="col-md-5">
@@ -413,13 +326,11 @@
         <div class="row featurette">
           <div class="col-md-7 order-md-2">
             <h2 class="featurette-heading fw-normal lh-1">
-              Oh yeah, it’s that good.
-              <span class="text-body-secondary">See for yourself.</span>
+              Na Academia Bombados
+              <span class="text-body-secondary">você encontra os melhores profissionais.</span>
             </h2>
             <p class="lead">
-              Another featurette? Of course. More placeholder content here to
-              give you an idea of how this layout would work with some actual
-              real-world content in place.
+              contamos com uma equipe de profissionais altamente qualificados, prontos para ajudar você.
             </p>
           </div>
           <div class="col-md-5 order-md-1">
@@ -448,14 +359,11 @@
         <div class="row featurette">
           <div class="col-md-7">
             <h2 class="featurette-heading fw-normal lh-1">
-              And lastly, this one.
-              <span class="text-body-secondary">Checkmate.</span>
+              Temos também aulas de ginástica.
+  
             </h2>
             <p class="lead">
-              And yes, this is the last block of representative placeholder
-              content. Again, not really intended to be actually read, simply
-              here to give you a better view of what this would look like with
-              some actual content. Your content.
+              Na academia Bombados, oferecemos uma variedade de aulas de ginástica para atender às suas preferências.
             </p>
           </div>
           <div class="col-md-5">
@@ -483,13 +391,15 @@
         <hr class="featurette-divider" />
         <!-- /END THE FEATURETTES -->
       </div>
-      <!-- /.container -->
+
+      <!-- Final dos cards  -->
+
       <!-- FOOTER -->
       <footer class="container">
-        <p class="float-end"><a href="#">Back to top</a></p>
+        <p class="float-end"><a href="#">voltar ao topo</a></p>
         <p>
-          &copy; 2017–2025 Company, Inc. &middot;
-          <a href="#">Privacy</a> &middot; <a href="#">Terms</a>
+          &copy;2026 emia Bombados &middot;
+          <a href="#">Privacy</a> &middot; <a href="#">termos
         </p>
       </footer>
     </main>
